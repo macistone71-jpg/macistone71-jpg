@@ -1,0 +1,15 @@
+<svg width="380" height="86" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="点击进入个人网站">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1e2e"/>
+      <stop offset="100%" stop-color="#181825"/>
+    </linearGradient>
+  </defs>
+  <rect width="380" height="86" rx="14" fill="url(#bg)" stroke="#45475a" stroke-width="1.5"/>
+  <circle cx="26" cy="28" r="6.5" fill="#f38ba8"/>
+  <circle cx="48" cy="28" r="6.5" fill="#fab387"/>
+  <circle cx="70" cy="28" r="6.5" fill="#a6e3a1"/>
+  <text x="26" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#cdd6f4">
+    <tspan fill="#89b4fa">$</tspan><tspan> open </tspan><tspan fill="#f9e2af">macistone71-jpg.github.io</tspan>
+  </text>
+</svg>
