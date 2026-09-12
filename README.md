@@ -10,21 +10,13 @@
 
 > 日拱一卒，功不唐捐
 
-我是何庆丰（David / macistone71-jpg），计算机科学与技术背景，具有高途集团 AI 产品经理工作经历。
+我是何庆丰，一名有两年经验的产品经理。
 
-专注教育 AI 与 Agent 应用，实践涵盖需求分析、工作流设计、Prompt 优化、生成结果评测与人机协作。关注如何把 AI 能力转化为可用、可控、可验证的产品。
-
-[完整个人介绍](https://macistone71-jpg.github.io/dujiaoshou1/about.html) · [人人都是产品经理：千秋折桂向轩辕](https://www.woshipm.com/u/1685123) · [公众号：千秋少年创意园](https://mp.weixin.qq.com/s/GpXb11O-Rpft1lFoCflEKQ)
+喜欢研究用户、拆解需求，把模糊的想法一步步做成能用的产品。这个网站是自己搭的，用来记录这两年的产品思考、踩过的坑和学到的东西。
 
 🌐 [个人网站](https://macistone71-jpg.github.io/dujiaoshou1/) · ✉️ [邮箱](mailto:macistone71@gmail.com) · 🐙 [GitHub](https://github.com/macistone71-jpg)
 
 ---
-
-## 教育 AI 与游戏创作实践
-
-- **智备课**：独立负责产品研究、方案设计与核心验证，围绕教学内容生产，关注来源追溯、教学目标对齐、质量校验与人工审核，项目已进入正式运营阶段。
-- **知测云**：独立负责产品研究、方案设计与核心验证，围绕知识检测与学习诊断，设计考试蓝图、试题质量控制及补练闭环，项目已进入正式运营阶段。
-- **Veyra**：独立完成产品定义、交互设计与 AI 辅助开发，交付 Web 交互原型和可玩的小游戏。当前生成流程采用前端模拟，尚未接入真实模型生成服务。
 
 ## ⭐ 精选项目
 
@@ -70,8 +62,8 @@
 
 ## 关于我
 
-- 教育 AI 与 Agent 应用实践
-- 需求分析、Prompt 优化、评测与人机协作
+- 产品经理 · 2 年经验
+- 喜欢研究用户、拆解需求
 - 自己搭个人网站，记录产品思考与踩坑
 
 ---
@@ -82,11 +74,9 @@
 
 [中文 ↑](#zh) · **English**
 
-Hi, I'm He Qingfeng (David / macistone71-jpg), with a computer science background and experience as an AI Product Manager at Gaotu Group.
+Hi, I'm David (He Qingfeng), a product manager with two years of experience.
 
-I focus on educational AI and agent applications, including requirements analysis, workflow design, prompt optimization, evaluation, and human review. I independently led product research, solution design, and core validation for Zhi Bei Ke and Zhi Ce Yun, both now in operational use. My independent Veyra project delivers a web interaction prototype and a playable game; its generation workflow is simulated and is not connected to a live model generation service.
-
-[Full profile](https://macistone71-jpg.github.io/dujiaoshou1/about.html)
+I enjoy studying users and breaking down requirements, turning vague ideas into usable products step by step. This website is self-built, documenting my product thinking, pitfalls, and lessons learned over the past two years.
 
 > Small daily progress leads to long-term achievement.
 
@@ -100,6 +90,6 @@ I focus on educational AI and agent applications, including requirements analysi
 
 ### About
 
-- Educational AI and agent application practice
-- Requirements analysis, prompt optimization, evaluation, and human-in-the-loop workflows
+- Product Manager · 2 years
+- Passionate about user research and requirement breakdown
 - Self-built personal website to share product thinking
